@@ -116,6 +116,7 @@ try:
     sys.path.insert(0, str(ROOT))
     from sealed_bid_sourcing.model import HIGHER_IS_BETTER, validate_scenario_data
     from sealed_bid_sourcing.scoring import build_run
+    from sealed_bid_sourcing.sensitivity import award_changes, with_markup
 
     base_scenario = json.loads((ROOT / "scenarios" / "v0_10x5.json").read_text(encoding="utf-8"))
 
@@ -178,10 +179,8 @@ try:
         for lot in edited["lots"]:
             if lot["id"] == sel_lot_id:
                 lot["scoring_weights"] = new_weights
-        for supplier in edited["suppliers"]:
-            supplier["defensive_markup_pct"] = round(
-                min(1.0, supplier.get("defensive_markup_pct", 0.0) * markup_scale), 6
-            )
+        weighted = edited
+        edited = with_markup(weighted, markup_scale)
 
         errors = validate_scenario_data(edited)
         if errors:
@@ -217,6 +216,21 @@ try:
                     }
                 )
             st.dataframe(pd.DataFrame(live_rows), use_container_width=True, hide_index=True)
+
+            st.subheader(f"When does {sel_lot_id} change hands?")
+            changes = award_changes(weighted, sel_lot_id)
+            if len(changes) == 1:
+                st.write("The same supplier wins at all 21 sampled multipliers." if changes[0]["winner"]
+                         else "No supplier clears this lot at any sampled multiplier.")
+            else:
+                change = changes[1]
+                st.write(f"First observed change at {change['multiplier']:.1f}×. "
+                         f"{changes[0]['winner'] or 'Unassigned'} → {change['winner'] or 'Unassigned'}")
+            st.dataframe([{**row, "winner": row["winner"] or "Unassigned"} for row in changes],
+                         hide_index=True, use_container_width=True)
+            st.caption("These are the start and each change in the unsealed award from 0× to 2× in 0.1× steps. "
+                       "Prices are shown at those steps. The scoring weights above stay fixed. "
+                       "The actual switch can fall between steps.")
 
             sel_s = s_by_lot[sel_lot_id]
             base_s = sealed_by_lot.get(sel_lot_id, {})

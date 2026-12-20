@@ -12,6 +12,14 @@ to 0 and the gap is 0.00, which the zero-markup control in
 `reports/surplus_delta.md` shows. This repo measures what that assumed padding
 costs the buyer when the losing bids never leave the envelope.
 
+## Who wins between 0× and 1×?
+
+Open `streamlit run streamlit_app.py` and pick L4. At the original scoring
+weights, S07 gives way to S09 at the 0.3× sample, S04 at 0.6× and S02 at
+1.0×. By 1.3× the lot has no award. The app clears the scenario at 21 steps,
+each time scaling the original markups. Change the scoring weights to see
+which switches survive. A bidder can lose on points before hitting the reserve.
+
 ## What it does
 
 A reverse auction asks suppliers to bid down a price. The benchmark assumes that
