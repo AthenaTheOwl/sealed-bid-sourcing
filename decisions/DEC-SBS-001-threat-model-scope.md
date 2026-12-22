@@ -1,4 +1,4 @@
-# DEC-SBS-001 - Threat Model Scope
+# DEC-SBS-001: Threat Model Scope
 
 Status: accepted
 

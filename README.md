@@ -84,7 +84,7 @@ headline: under the assumed defensive markups, the sealed run keeps +2,259.00 bu
 ```
 
 Ranked by buyer gain under the modeled markups, biggest first. It reads the
-committed receipts under `runs/` and the `internal_audit.json` next to each —
+committed receipts under `runs/` and the `internal_audit.json` next to each,
 offline, read-only.
 
 ## Live demo
@@ -109,12 +109,12 @@ main file `streamlit_app.py`.
 The procurement cluster works the same supplier graph from different angles:
 
 - [procurement-negotiation-lab](https://github.com/AthenaTheOwl/procurement-negotiation-lab)
-  — the surplus left on the table when two parties fail to coordinate a deal, a
+  is about the surplus left on the table when two parties fail to coordinate a deal, a
   relative of the modeled markup gap this repo measures.
 - [procurement-pattern-library](https://github.com/AthenaTheOwl/procurement-pattern-library)
-  — the recurring single-source and fallback shapes that make a sealed auction
+  covers the recurring single-source and fallback shapes that make a sealed auction
   worth running in the first place.
-- [source-decay-ledger](https://github.com/AthenaTheOwl/source-decay-ledger) — the
+- [source-decay-ledger](https://github.com/AthenaTheOwl/source-decay-ledger): the
   upstream feed: which sources still earn their place before they reach a sourcing
   decision.
 

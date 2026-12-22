@@ -1,4 +1,4 @@
-# Requirements - Design Ledger
+# Requirements: Design Ledger
 
 Brand prefix: SBS.
 

@@ -1,4 +1,4 @@
-# Acceptance - v0.1 Data Report
+# Acceptance: v0.1 Data Report
 
 ## Required Commands
 
