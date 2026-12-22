@@ -1,4 +1,4 @@
-# DEC-SBS-000 - Benchmark Shape
+# DEC-SBS-000: Benchmark Shape
 
 Status: accepted
 

@@ -1,4 +1,4 @@
-# DEC-SBS-002 - PyCA as v0 Crypto Boundary
+# DEC-SBS-002: PyCA as v0 Crypto Boundary
 
 Status: accepted
 

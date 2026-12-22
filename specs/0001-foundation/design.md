@@ -1,4 +1,4 @@
-# Design — Foundation
+# Design: Foundation
 
 ## Shape
 
@@ -28,7 +28,7 @@ scenarios/v0_10x5.json
 The paper's load-bearing claim is that the sealed runtime *recovers
 surplus* compared to the unsealed status quo. That requires a
 faithful simulation of what bid-comparison agents actually do today.
-The baseline does not need to be perfect — it needs to be plausibly
+The baseline does not need to be perfect. It needs to be plausibly
 disclosable. A defensible mid-point of published Coupa / Pactum
 behavior is enough.
 

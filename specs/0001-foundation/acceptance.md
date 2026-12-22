@@ -1,4 +1,4 @@
-# Acceptance — v0 Foundation
+# Acceptance: v0 Foundation
 
 "v0 done" means the canonical 10-supplier 5-lot benchmark runs end-
 to-end under both runtimes, the surplus-delta report exists, the
@@ -41,12 +41,12 @@ cd paper && pdflatex sealed-bid-sourcing.tex
 
 ## Artifacts that must exist
 
-- `scenarios/v0_10x5.json` — the canonical benchmark.
+- `scenarios/v0_10x5.json`: the canonical benchmark.
 - `runs/sealed_v0/receipt.json` and `runs/unsealed_v0/receipt.json`
-  — both runtimes' outputs on the benchmark.
-- `reports/surplus_delta.md` — the headline number.
-- `paper/sealed-bid-sourcing.pdf` — compiled draft.
-- `paper/leakage_bounds.yaml` — matches the deployed sealed runtime.
+  (both runtimes' outputs on the benchmark).
+- `reports/surplus_delta.md`: the headline number.
+- `paper/sealed-bid-sourcing.pdf`: compiled draft.
+- `paper/leakage_bounds.yaml`: matches the deployed sealed runtime.
 - `decisions/DEC-SBS-001` and `DEC-SBS-002`.
 
 ## Out of scope for v0

@@ -1,6 +1,6 @@
-# Tasks — Foundation
+# Tasks: Foundation
 
-## PR 0002 — scenario schema, benchmark instance, paper skeleton
+## PR 0002: scenario schema, benchmark instance, paper skeleton
 
 - [x] Write `schemas/scenario.schema.json` matching R-SBS-001 and
       R-SBS-002. (Vickrey selection removed; see STATUS.md.)
@@ -16,7 +16,7 @@
       `scripts/validate_leakage_bound.py`.
 - [x] Add `pyproject.toml`.
 
-## PR 0003 — runtime reference implementation
+## PR 0003: runtime reference implementation
 
 - [ ] Implement `src/sealed_bid_sourcing/runtime/sealed.py` using
       additive-secret-sharing + PSI primitives from
@@ -28,7 +28,7 @@
 - [ ] Write `tests/test_sealed_runtime.py` against `v0_10x5.json`.
 - [ ] Verify run-receipts validate against schema.
 
-## PR 0004 — surplus-delta analysis and paper draft v0
+## PR 0004: surplus-delta analysis and paper draft v0
 
 - [ ] Implement `src/sealed_bid_sourcing/analysis/surplus_delta.py`.
 - [ ] Run both runtimes on `v0_10x5.json`; emit

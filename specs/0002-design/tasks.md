@@ -1,4 +1,4 @@
-# Tasks - v0.1 Data Report
+# Tasks: v0.1 Data Report
 
 - [x] Add `schemas/scenario.schema.json`.
 - [x] Add `schemas/receipt.schema.json`.
